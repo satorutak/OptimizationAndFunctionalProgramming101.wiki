@@ -1,0 +1,1 @@
+Optimize something means minimize or maximize something. 
