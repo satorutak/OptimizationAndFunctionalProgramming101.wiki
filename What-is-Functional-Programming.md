@@ -1,0 +1,1 @@
+There are lots of programming languages exist today and we can group most of those into 2 groups, procedural programming languages, like Python and PHP, and functional programming ones, like JavaScript and Haskell. 
